@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inkslip — Privacy Policy</title>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #c2410c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 40px 20px 80px;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px 44px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+.meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+.summary {
+  background: #f1f5f9;
+  border-left: 4px solid var(--accent);
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+h2 { font-size: 18px; margin: 28px 0 10px; color: var(--text); }
+p, ul { margin: 0 0 14px; color: #1e293b; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav { margin-bottom: 20px; font-size: 14px; }
+footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin-top: 24px; }
+.ext-card {
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  color: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.ext-card:hover { text-decoration: none; border-color: #94a3b8; box-shadow: 0 4px 14px rgba(15,23,42,0.06); }
+.ext-card h3 { margin: 0 0 6px; font-size: 17px; }
+.ext-card p { margin: 0; font-size: 14px; color: var(--muted); }
+@media (max-width: 600px) { .wrap { padding: 26px 22px; } }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav"><a href="./index.html">← All Extensions</a></div>
+    <span class="badge">Privacy Policy</span>
+    <h1>Inkslip — Personalization Sheets for Etsy & Shopify Orders</h1>
+    <div class="meta">Last updated: <span data-field="date">2026-12-16</span></div>
+    <div class="summary">Imported order CSVs, buyer personalization notes, and production batches are processed 100% locally in your browser. Your shop orders never touch any external server.</div>
+    <h2>1. What Inkslip processes and where it is stored</h2>
+<p>Inkslip processes order data that you explicitly import via CSV file, scan from the active order tab via "Scan this page", or add via the right-click context menu ("Add selected text to Inkslip"). This may include order numbers, item titles, quantities, buyer names, personalization notes, and gift messages.</p>
+        <p>All batches, templates, and usage counters are stored solely on your computer in <code>chrome.storage.local</code>. We operate no backend servers and cannot view your orders.</p>
+<h2>2. Network requests and payments</h2>
+<p>Inkslip never connects to Etsy or Shopify APIs and never transmits order data over the internet. The only network requests are license activations and periodic validations with <strong>Polar (polar.sh)</strong> (or ExtensionPay / Stripe) containing solely your license key and activation ID.</p>
+<h2>3. Permissions explained</h2>
+<ul>
+          <li><code>storage</code>: Stores your imported order batches, templates, and plan status locally.</li>
+          <li><code>activeTab</code> &amp; <code>scripting</code>: Scans labeled personalization text on the current tab only when you click "Scan this page".</li>
+          <li><code>contextMenus</code>: Adds "Add selected text to Inkslip" when you right-click selected text.</li>
+          <li><code>alarms</code>: Periodically re-validates your Pro license key in the background.</li>
+          <li>Optional host access (<code>api.polar.sh</code>): Requested only when activating a Pro license key.</li>
+        </ul>
+<h2>4. No tracking or data sale</h2>
+<p>Inkslip includes no analytics, ads, trackers, or remote code. Delete batches anytime in the workspace or uninstall the extension to remove all stored data. Not directed at children under 13.</p>
+    <h2>Contact</h2>
+    <p>Questions or support requests: <strong data-field="dev">Lee JaeJun</strong> — <a data-field="email" href="mailto:sjaqjnjs@gmail.com">sjaqjnjs@gmail.com</a></p>
+    <footer>
+      Changes to this policy will be posted on this page with an updated revision date.
+    </footer>
+  </main>
+</body>
+</html>
