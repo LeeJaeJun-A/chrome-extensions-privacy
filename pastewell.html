@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pastewell — Privacy Policy</title>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #4f46e5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 40px 20px 80px;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px 44px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+.meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+.summary {
+  background: #f1f5f9;
+  border-left: 4px solid var(--accent);
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+h2 { font-size: 18px; margin: 28px 0 10px; color: var(--text); }
+p, ul { margin: 0 0 14px; color: #1e293b; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.nav { margin-bottom: 20px; font-size: 14px; }
+footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+@media (max-width: 600px) { .wrap { padding: 26px 22px; } }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="nav"><a href="./index.html">← All Extensions</a></div>
+    <span class="badge">Privacy Policy</span>
+    <h1>Pastewell — Clean Copy for ChatGPT &amp; Claude</h1>
+    <div class="meta">Last updated: <span data-field="date">2026-12-26</span></div>
+    <div class="summary">Copied AI answers and selected text are cleaned 100% locally inside your browser at the moment you copy. Pastewell never reads your clipboard in the background, never reads or stores your conversations, and sends zero text to any server.</div>
+    <h2>1. What Pastewell processes and where data is stored</h2>
+    <p>On enabled AI chat sites (<code>chatgpt.com</code>, <code>chat.openai.com</code>, and <code>claude.ai</code>, plus optional extra AI chat sites you explicitly turn on), Pastewell cleans text at the exact moment you copy—via the site's copy button or <code>Ctrl/Cmd+C</code>. On any other webpage, it runs only when you highlight text and choose <em>"Clean copy with Pastewell"</em> from the right-click context menu.</p>
+    <p>Only your preferences (output preset, formatting toggles, custom find/replace rules), numeric removal counters (numbers only, never text), trial start timestamp, and optional Pro license state are stored locally on your device in <code>chrome.storage.local</code>.</p>
+    <h2>2. Network requests and payments</h2>
+    <p>Pastewell operates no developer backend servers and never transmits copied text over the network. The only network requests are license activations and periodic validations with <strong>Polar (polar.sh)</strong> or <strong>ExtensionPay (extensionpay.com / Stripe)</strong> containing solely your license key or anonymous extension status identifier.</p>
+    <h2>3. Permissions explained</h2>
+    <ul>
+      <li>Host access (<code>chatgpt.com</code>, <code>chat.openai.com</code>, <code>claude.ai</code>): Cleans text at the moment you copy on these sites.</li>
+      <li>Optional host access (Gemini, Perplexity, Copilot, DeepSeek, Grok, Polar/Lemon Squeezy API): Requested at runtime only when you enable an extra AI site or activate a license key.</li>
+      <li><code>storage</code>: Saves your preferences, custom rules, and numeric counters locally.</li>
+      <li><code>activeTab</code> &amp; <code>scripting</code>: Registers cleaning scripts on extra AI sites you enable, displays site status in the popup, and performs one-off clean copy when you click the right-click menu.</li>
+      <li><code>contextMenus</code>: Adds "Clean copy with Pastewell" when right-clicking selected text.</li>
+      <li><code>alarms</code>: Periodically refreshes your Pro license status in the background.</li>
+    </ul>
+    <h2>4. No tracking or data sale</h2>
+    <p>Pastewell includes no analytics, ads, trackers, or remote code, and never sells or shares user data. Uninstall the extension anytime to remove all local storage data. Not directed at children under 13.</p>
+    <h2>Contact</h2>
+    <p>Questions or support requests: <strong data-field="dev">Lee JaeJun</strong> — <a data-field="email" href="mailto:sjaqjnjs@gmail.com">sjaqjnjs@gmail.com</a></p>
+    <footer>
+      Changes to this policy will be posted on this page with an updated revision date.
+    </footer>
+  </main>
+</body>
+</html>
